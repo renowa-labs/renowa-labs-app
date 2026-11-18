@@ -29,7 +29,7 @@ export default function PonderletSupportPage() {
             </section>
             <section className="grid gap-3">
               <h2 className={headingClass}>Learn the games</h2>
-              <p>Open a game&apos;s puzzle list and choose How to play for a short practice lesson. Practice uses a separate board. For small cells on a dense number or picture board, choose Enlarge to work on a smaller area.</p>
+              <p>Open a game&apos;s puzzle list and choose How to play for a short practice lesson. Practice uses a separate board and stays free.</p>
             </section>
             <section className="grid gap-3">
               <h2 className={headingClass}>Saved progress</h2>
@@ -42,7 +42,7 @@ export default function PonderletSupportPage() {
             </section>
             <section className="grid gap-3">
               <h2 className={headingClass}>Privacy and deletion requests</h2>
-              <p>Read the <Link className={linkClass} href="/privacy/ponderlet">Ponderlet Privacy Policy</Link> for details about local saves and optional feedback. For a question or deletion request concerning a message you sent, email <a className={linkClass} href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with its approximate date and enough information to locate it.</p>
+              <p>Read the <Link className={linkClass} href="/privacy/ponderlet">Ponderlet Privacy Policy</Link> for details about local saves, feedback, advertisements, purchases, and optional usage sharing. For a question or deletion request concerning a message you sent, email <a className={linkClass} href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with its approximate date and enough information to locate it.</p>
             </section>
           </div>
         </Container>
